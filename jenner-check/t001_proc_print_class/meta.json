@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_print_class",
+  "source_file": "utl-speedy-submission-of-blocks-of-code-is-fundamental-to-speed-programming.sas",
+  "source_blob_sha": "0312a62b9d3f29039eafc778aa4c0fcd9e5bae05",
+  "source_commit": "47dae6281337b3459ac7d5f506e317b37efcc596",
+  "tier": "real_data",
+  "notes": "Extracts the canonical proc print example block from the speed-programming tutorial — the exact code shown as the 'point and shoot' demo block that the whole repo is built around"
+}
